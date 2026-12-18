@@ -1,0 +1,185 @@
+{
+ "floor_level": 0,
+ "objects": [
+  {
+   "svg_id": "f0-corridor",
+   "code": "KOR",
+   "name": "Komunikacja",
+   "type": "circulation"
+  },
+  {
+   "svg_id": "f0-room-26",
+   "code": "26",
+   "name": "Sala 26",
+   "type": "classroom"
+  },
+  {
+   "svg_id": "f0-room-23",
+   "code": "23",
+   "name": "Sala 23",
+   "type": "classroom"
+  },
+  {
+   "svg_id": "f0-nurse",
+   "code": "PIEL",
+   "name": "Pielęgniarka",
+   "type": "administration"
+  },
+  {
+   "svg_id": "f0-vice-directors",
+   "code": "WICEDYR",
+   "name": "V-ce Dyrektorzy",
+   "type": "administration"
+  },
+  {
+   "svg_id": "f0-pe-staff",
+   "code": "WF",
+   "name": "Pomieszczenie wuefistów",
+   "type": "sport"
+  },
+  {
+   "svg_id": "f0-gym",
+   "code": "GIM",
+   "name": "Sala gimnastyczna",
+   "type": "sport"
+  },
+  {
+   "svg_id": "f0-locker-m",
+   "code": "SZ-M",
+   "name": "Szatnia męska",
+   "type": "sport"
+  },
+  {
+   "svg_id": "f0-locker-d",
+   "code": "SZ-D",
+   "name": "Szatnia damska",
+   "type": "sport"
+  },
+  {
+   "svg_id": "f0-admin-manager",
+   "code": "KIER-ADM",
+   "name": "Kierownik administracji",
+   "type": "administration"
+  },
+  {
+   "svg_id": "f0-stairs-c",
+   "code": "SCH-C",
+   "name": "Schody C",
+   "type": "facility"
+  },
+  {
+   "svg_id": "f0-cloakroom",
+   "code": "SZATNIA",
+   "name": "Szatnia",
+   "type": "utility"
+  },
+  {
+   "svg_id": "f0-room-304",
+   "code": "304",
+   "name": "Sala 304",
+   "type": "classroom"
+  },
+  {
+   "svg_id": "f0-room-305",
+   "code": "305",
+   "name": "Sala 305",
+   "type": "classroom"
+  },
+  {
+   "svg_id": "f0-tech-a",
+   "code": "TECH-A",
+   "name": "Pomieszczenie techniczne A",
+   "type": "technical"
+  },
+  {
+   "svg_id": "f0-tech-b",
+   "code": "TECH-B",
+   "name": "Pomieszczenie techniczne B",
+   "type": "technical"
+  },
+  {
+   "svg_id": "f0-tech-c",
+   "code": "TECH-C",
+   "name": "Pomieszczenie techniczne C",
+   "type": "technical"
+  },
+  {
+   "svg_id": "f0-wc-d",
+   "code": "WC-D",
+   "name": "WC damskie",
+   "type": "facility"
+  },
+  {
+   "svg_id": "f0-wc-staff",
+   "code": "WC-N",
+   "name": "WC nauczycieli",
+   "type": "facility"
+  },
+  {
+   "svg_id": "f0-stairs-a",
+   "code": "SCH-A",
+   "name": "Schody A",
+   "type": "facility"
+  },
+  {
+   "svg_id": "f0-stairs-b",
+   "code": "SCH-B",
+   "name": "Schody B",
+   "type": "facility"
+  },
+  {
+   "svg_id": "f0-wc-m",
+   "code": "WC-M",
+   "name": "WC męskie",
+   "type": "facility"
+  },
+  {
+   "svg_id": "f0-lift",
+   "code": "WINDA",
+   "name": "Winda",
+   "type": "facility"
+  },
+  {
+   "svg_id": "f0-buffet",
+   "code": "BUFET",
+   "name": "Bufet",
+   "type": "utility"
+  },
+  {
+   "svg_id": "f0-staffroom",
+   "code": "PN",
+   "name": "Pokój nauczycielski",
+   "type": "administration"
+  },
+  {
+   "svg_id": "f0-room-07",
+   "code": "07",
+   "name": "Sala 07",
+   "type": "classroom"
+  },
+  {
+   "svg_id": "f0-secretariat",
+   "code": "SEKR",
+   "name": "Sekretariat",
+   "type": "administration"
+  },
+  {
+   "svg_id": "f0-director",
+   "code": "DYR",
+   "name": "Dyrektor",
+   "type": "administration"
+  },
+  {
+   "svg_id": "f0-tech-d",
+   "code": "TECH-D",
+   "name": "Pomieszczenie techniczne D",
+   "type": "technical"
+  },
+  {
+   "svg_id": "f0-tech-e",
+   "code": "TECH-E",
+   "name": "Pomieszczenie techniczne E",
+   "type": "technical"
+  }
+ ]
+}

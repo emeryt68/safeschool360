@@ -1,0 +1,113 @@
+{
+ "floor_level": 2,
+ "objects": [
+  {
+   "svg_id": "f2-corridor",
+   "code": "KOR",
+   "name": "Korytarz",
+   "type": "circulation"
+  },
+  {
+   "svg_id": "f2-room-217",
+   "code": "217",
+   "name": "Sala 217",
+   "type": "classroom"
+  },
+  {
+   "svg_id": "f2-room-216",
+   "code": "216",
+   "name": "Sala 216",
+   "type": "classroom"
+  },
+  {
+   "svg_id": "f2-room-215",
+   "code": "215",
+   "name": "Sala 215",
+   "type": "classroom"
+  },
+  {
+   "svg_id": "f2-room-214",
+   "code": "214",
+   "name": "Sala 214",
+   "type": "classroom"
+  },
+  {
+   "svg_id": "f2-room-213",
+   "code": "213",
+   "name": "Sala 213",
+   "type": "classroom"
+  },
+  {
+   "svg_id": "f2-room-203",
+   "code": "203",
+   "name": "Sala 203",
+   "type": "classroom"
+  },
+  {
+   "svg_id": "f2-room-204",
+   "code": "204",
+   "name": "Sala 204",
+   "type": "classroom"
+  },
+  {
+   "svg_id": "f2-room-205",
+   "code": "205",
+   "name": "Sala 205",
+   "type": "classroom"
+  },
+  {
+   "svg_id": "f2-room-206",
+   "code": "206",
+   "name": "Sala 206",
+   "type": "classroom"
+  },
+  {
+   "svg_id": "f2-room-207",
+   "code": "207",
+   "name": "Sala 207",
+   "type": "classroom"
+  },
+  {
+   "svg_id": "f2-room-208",
+   "code": "208",
+   "name": "Sala 208",
+   "type": "classroom"
+  },
+  {
+   "svg_id": "f2-room-209",
+   "code": "209",
+   "name": "Sala 209",
+   "type": "classroom"
+  },
+  {
+   "svg_id": "f2-wc-d",
+   "code": "WC-D",
+   "name": "WC damskie",
+   "type": "facility"
+  },
+  {
+   "svg_id": "f2-wc-m",
+   "code": "WC-M",
+   "name": "WC męskie",
+   "type": "facility"
+  },
+  {
+   "svg_id": "f2-stairs-a",
+   "code": "SCH-A",
+   "name": "Schody A",
+   "type": "facility"
+  },
+  {
+   "svg_id": "f2-stairs-b",
+   "code": "SCH-B",
+   "name": "Schody B",
+   "type": "facility"
+  },
+  {
+   "svg_id": "f2-lift",
+   "code": "WINDA",
+   "name": "Winda",
+   "type": "facility"
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1140 750" width="1140" height="750" font-family="Arial, sans-serif" aria-labelledby="map-title"><title id="map-title">V LO – PIĘTRO II</title><defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse"><rect width="6" height="6" fill="#fafafa"/><path d="M0 6L6 0" stroke="#d5dadd" stroke-width="1"/></pattern></defs><style>.map-object {cursor:pointer} .map-object:hover .shape,.map-object:focus .shape {stroke:#1765a5;stroke-width:3} .map-object[data-status="open"] .shape {stroke:#b45309;stroke-width:3} .map-object[data-status="resolved"] .shape {stroke:#15803d;stroke-width:3}</style><rect width="1140" height="750" fill="#fff"/>
+<text x="55" y="55" font-size="30" text-anchor="start" fill="#354653" font-weight="bold" pointer-events="none">PIĘTRO II</text>
+<text x="55" y="80" font-size="15" text-anchor="start" fill="#354653" font-weight="bold" pointer-events="none">Legenda</text>
+<rect x="55" y="96" width="19" height="19" rx="2" fill="#b5c8d6" stroke="#71818b"/>
+<text x="82" y="110" font-size="11" text-anchor="start" fill="#354653" font-weight="normal" pointer-events="none">Sale dydaktyczne</text>
+<rect x="55" y="120" width="19" height="19" rx="2" fill="#ffffff" stroke="#71818b"/>
+<text x="82" y="134" font-size="11" text-anchor="start" fill="#354653" font-weight="normal" pointer-events="none">Komunikacja</text>
+<rect x="245" y="96" width="29" height="19" rx="2" fill="url(#hatch)" stroke="#71818b"/>
+<text x="259.5" y="109" font-size="9" text-anchor="middle" fill="#354653" font-weight="normal" pointer-events="none">SCH</text>
+<text x="282" y="110" font-size="11" text-anchor="start" fill="#354653" font-weight="normal" pointer-events="none">Schody</text>
+<rect x="245" y="120" width="29" height="19" rx="2" fill="url(#hatch)" stroke="#71818b"/>
+<text x="259.5" y="133" font-size="9" text-anchor="middle" fill="#354653" font-weight="normal" pointer-events="none">W</text>
+<text x="282" y="134" font-size="11" text-anchor="start" fill="#354653" font-weight="normal" pointer-events="none">Winda</text>
+<rect x="245" y="144" width="29" height="19" rx="2" fill="url(#hatch)" stroke="#71818b"/>
+<text x="259.5" y="157" font-size="9" text-anchor="middle" fill="#354653" font-weight="normal" pointer-events="none">M</text>
+<text x="282" y="158" font-size="11" text-anchor="start" fill="#354653" font-weight="normal" pointer-events="none">WC męskie</text>
+<rect x="245" y="168" width="29" height="19" rx="2" fill="url(#hatch)" stroke="#71818b"/>
+<text x="259.5" y="181" font-size="9" text-anchor="middle" fill="#354653" font-weight="normal" pointer-events="none">D</text>
+<text x="282" y="182" font-size="11" text-anchor="start" fill="#354653" font-weight="normal" pointer-events="none">WC damskie</text>
+<g id="f2-corridor" class="map-object circulation" data-floor="2" data-kind="circulation" data-name="Korytarz" tabindex="0" role="button" aria-label="Korytarz"><title>Korytarz</title>
+<path d="M55 540 H471 V145 H582 V540 H705 V514 H738 V540 H790 V680 H55 Z" fill="#ffffff" stroke="#71818b" stroke-width="1" class="shape"/>
+</g>
+<g id="f2-room-217" class="map-object classroom" data-floor="2" data-kind="classroom" data-name="Sala 217" tabindex="0" role="button" aria-label="Sala 217"><title>Sala 217</title>
+<rect x="477" y="150" width="69" height="62" rx="3" fill="#b5c8d6" stroke="#71818b" stroke-width="1" class="shape"/>
+<text x="511.5" y="185.0" font-size="11" text-anchor="middle" fill="#354653" font-weight="normal" pointer-events="none">217</text>
+</g>
+<g id="f2-room-216" class="map-object classroom" data-floor="2" data-kind="classroom" data-name="Sala 216" tabindex="0" role="button" aria-label="Sala 216"><title>Sala 216</title>
+<rect x="477" y="217" width="69" height="62" rx="3" fill="#b5c8d6" stroke="#71818b" stroke-width="1" class="shape"/>
+<text x="511.5" y="252.0" font-size="11" text-anchor="middle" fill="#354653" font-weight="normal" pointer-events="none">216</text>
+</g>
+<g id="f2-room-215" class="map-object classroom" data-floor="2" data-kind="classroom" data-name="Sala 215" tabindex="0" role="button" aria-label="Sala 215"><title>Sala 215</title>
+<rect x="477" y="284" width="69" height="21" rx="3" fill="#b5c8d6" stroke="#71818b" stroke-width="1" class="shape"/>
+<text x="511.5" y="298.5" font-size="11" text-anchor="middle" fill="#354653" font-weight="normal" pointer-events="none">215</text>
+</g>
+<g id="f2-room-214" class="map-object classroom" data-floor="2" data-kind="classroom" data-name="Sala 214" tabindex="0" role="button" aria-label="Sala 214"><title>Sala 214</title>
+<rect x="477" y="310" width="69" height="151" rx="3" fill="#b5c8d6" stroke="#71818b" stroke-width="1" class="shape"/>
+<text x="511.5" y="389.5" font-size="11" text-anchor="middle" fill="#354653" font-weight="normal" pointer-events="none">214</text>
+</g>
+<g id="f2-room-213" class="map-object classroom" data-floor="2" data-kind="classroom" data-name="Sala 213" tabindex="0" role="button" aria-label="Sala 213"><title>Sala 213</title>
+<rect x="477" y="466" width="69" height="73" rx="3" fill="#b5c8d6" stroke="#71818b" stroke-width="1" class="shape"/>
+<text x="511.5" y="506.5" font-size="11" text-anchor="middle" fill="#354653" font-weight="normal" pointer-events="none">213</text>
+</g>
+<g id="f2-room-203" class="map-object classroom" data-floor="2" data-kind="classroom" data-name="Sala 203" tabindex="0" role="button" aria-label="Sala 203"><title>Sala 203</title>
+<rect x="60" y="601" width="100" height="73" rx="3" fill="#b5c8d6" stroke="#71818b" stroke-width="1" class="shape"/>
+<text x="110.0" y="641.5" font-size="11" text-anchor="middle" fill="#354653" font-weight="normal" pointer-events="none">203</text>
+</g>
+<g id="f2-room-204" class="map-object classroom" data-floor="2" data-kind="classroom" data-name="Sala 204" tabindex="0" role="button" aria-label="Sala 204"><title>Sala 204</title>
+<rect x="164" y="601" width="100" height="73" rx="3" fill="#b5c8d6" stroke="#71818b" stroke-width="1" class="shape"/>
+<text x="214.0" y="641.5" font-size="11" text-anchor="middle" fill="#354653" font-weight="normal" pointer-events="none">204</text>
+</g>
+<g id="f2-room-205" class="map-object classroom" data-floor="2" data-kind="classroom" data-name="Sala 205" tabindex="0" role="button" aria-label="Sala 205"><title>Sala 205</title>
+<rect x="268" y="601" width="100" height="73" rx="3" fill="#b5c8d6" stroke="#71818b" stroke-width="1" class="shape"/>
+<text x="318.0" y="641.5" font-size="11" text-anchor="middle" fill="#354653" font-weight="normal" pointer-events="none">205</text>
+</g>
+<g id="f2-room-206" class="map-object classroom" data-floor="2" data-kind="classroom" data-name="Sala 206" tabindex="0" role="button" aria-label="Sala 206"><title>Sala 206</title>
+<rect x="372" y="601" width="100" height="73" rx="3" fill="#b5c8d6" stroke="#71818b" stroke-width="1" class="shape"/>
+<text x="422.0" y="641.5" font-size="11" text-anchor="middle" fill="#354653" font-weight="normal" pointer-events="none">206</text>
+</g>
+<g id="f2-room-207" class="map-object classroom" data-floor="2" data-kind="classroom" data-name="Sala 207" tabindex="0" role="button" aria-label="Sala 207"><title>Sala 207</title>
+<rect x="476" y="601" width="100" height="73" rx="3" fill="#b5c8d6" stroke="#71818b" stroke-width="1" class="shape"/>
+<text x="526.0" y="641.5" font-size="11" text-anchor="middle" fill="#354653" font-weight="normal" pointer-events="none">207</text>
+</g>
+<g id="f2-room-208" class="map-object classroom" data-floor="2" data-kind="classroom" data-name="Sala 208" tabindex="0" role="button" aria-label="Sala 208"><title>Sala 208</title>
+<rect x="580" y="601" width="100" height="73" rx="3" fill="#b5c8d6" stroke="#71818b" stroke-width="1" class="shape"/>
+<text x="630.0" y="641.5" font-size="11" text-anchor="middle" fill="#354653" font-weight="normal" pointer-events="none">208</text>
+</g>
+<g id="f2-room-209" class="map-object classroom" data-floor="2" data-kind="classroom" data-name="Sala 209" tabindex="0" role="button" aria-label="Sala 209"><title>Sala 209</title>
+<rect x="684" y="601" width="100" height="73" rx="3" fill="#b5c8d6" stroke="#71818b" stroke-width="1" class="shape"/>
+<text x="734.0" y="641.5" font-size="11" text-anchor="middle" fill="#354653" font-weight="normal" pointer-events="none">209</text>
+</g>
+<g id="f2-wc-d" class="map-object facility" data-floor="2" data-kind="facility" data-name="WC damskie" tabindex="0" role="button" aria-label="WC damskie"><title>WC damskie</title>
+<rect x="60" y="545" width="48" height="51" rx="3" fill="url(#hatch)" stroke="#71818b" stroke-width="1" class="shape"/>
+<text x="84.0" y="574.5" font-size="11" text-anchor="middle" fill="#354653" font-weight="normal" pointer-events="none">D</text>
+</g>
+<g id="f2-wc-m" class="map-object facility" data-floor="2" data-kind="facility" data-name="WC męskie" tabindex="0" role="button" aria-label="WC męskie"><title>WC męskie</title>
+<rect x="737" y="545" width="47" height="51" rx="3" fill="url(#hatch)" stroke="#71818b" stroke-width="1" class="shape"/>
+<text x="760.5" y="574.5" font-size="11" text-anchor="middle" fill="#354653" font-weight="normal" pointer-events="none">M</text>
+</g>
+<g id="f2-stairs-a" class="map-object facility" data-floor="2" data-kind="facility" data-name="Schody" tabindex="0" role="button" aria-label="Schody"><title>Schody</title>
+<rect x="203" y="545" width="100" height="22" rx="3" fill="url(#hatch)" stroke="#71818b" stroke-width="1" class="shape"/>
+<text x="253.0" y="560.0" font-size="11" text-anchor="middle" fill="#354653" font-weight="normal" pointer-events="none">SCH</text>
+</g>
+<g id="f2-stairs-b" class="map-object facility" data-floor="2" data-kind="facility" data-name="Schody" tabindex="0" role="button" aria-label="Schody"><title>Schody</title>
+<rect x="581" y="545" width="99" height="22" rx="3" fill="url(#hatch)" stroke="#71818b" stroke-width="1" class="shape"/>
+<text x="630.5" y="560.0" font-size="11" text-anchor="middle" fill="#354653" font-weight="normal" pointer-events="none">SCH</text>
+</g>
+<g id="f2-lift" class="map-object facility" data-floor="2" data-kind="facility" data-name="Winda" tabindex="0" role="button" aria-label="Winda"><title>Winda</title>
+<rect x="710" y="519" width="24" height="22" rx="3" fill="url(#hatch)" stroke="#71818b" stroke-width="1" class="shape"/>
+<text x="722.0" y="534.0" font-size="11" text-anchor="middle" fill="#354653" font-weight="normal" pointer-events="none">W</text>
+</g>
+<text x="55" y="725" font-size="11" text-anchor="start" fill="#354653" font-weight="normal" pointer-events="none">Mapa orientacyjna • rekonstrukcja wektorowa • wymaga weryfikacji z dokumentacją budynku</text>
+</svg>
