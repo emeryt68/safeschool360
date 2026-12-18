@@ -39,6 +39,12 @@ Konta demo (hasło `demo-haslo-safeschool`, MFA: wspólny sekret demo – bież�
 
 Dane demo są syntetyczne. Procedury w seederze to **zaślepki „DEMO – do uzupełnienia przez szkołę”**.
 
+## Bez Redisa (np. XAMPP na Windows)
+
+Kod nie wymaga Redisa. Skopiuj `.env.xampp.example` do `.env`: kolejki, cache, sesje i limity prób działają
+wtedy na bazie danych, a skrzynka powiadomień odświeża się co 30 s zamiast przez Reverb.
+Wymagane PHP 8.3+ z rozszerzeniami gd, intl, sodium, pdo_mysql, fileinfo.
+
 ## Mapy
 
 Pliki SVG trzech kondygnacji dostarczone przez szkołę: `resources/maps/floor-{0,1,2}.svg` oraz manifesty
